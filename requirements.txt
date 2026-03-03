@@ -1,0 +1,25 @@
+# GameAdvisor dependencies
+# Install with: pip install -r requirements.txt
+
+# Screen capture
+mss==9.0.2
+
+# AI vision & analysis
+anthropic>=0.40.0
+
+# UI framework
+PyQt6>=6.7.0
+
+# Image preprocessing
+Pillow>=10.4.0
+
+# Chess engine bridge (optional — needed only for Stockfish integration)
+stockfish>=3.28.0
+# python-chess is used for UCI→SAN conversion (optional but recommended)
+chess>=1.10.0
+
+# Poker hand evaluation
+treys>=0.1.8
+
+# Global hotkey registration
+keyboard>=0.13.5
